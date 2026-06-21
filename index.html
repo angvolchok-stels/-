@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ТРИде — Текстильный декор интерьера</title>
+
+  <meta name="description" content="ТРИде — эксклюзивный текстиль для дома: обои, шторы, скатерти, ковры. Премиум качество, уникальный дизайн.">
+  <meta name="keywords" content="текстиль, обои, шторы, скатерти, ковры, интерьер, декор">
+  <meta name="author" content="ТРИде">
+  <meta name="theme-color" content="#0a0a0a">
+
+  <meta property="og:title" content="ТРИде — Текстильный декор интерьера">
+  <meta property="og:description" content="Эксклюзивный текстиль для вашего дома. Премиум качество.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/icon-512.png">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/images/favicon.png">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ЗВЁЗДНЫЙ ФОН -->
+  <canvas id="starfield"></canvas>
+  <div id="particles"></div>
+
+  <!-- ХЕДЕР -->
+  <header class="header">
+    <a href="index.html" class="logo">✦ ТРИ<span>де</span></a>
+    <nav class="nav">
+      <a href="index.html" class="active">Главная</a>
+      <a href="wallpaper.html">Обои</a>
+      <a href="curtains.html">Шторы</a>
+      <a href="tablecloth.html">Скатерти</a>
+      <a href="carpets.html">Ковры</a>
+      <a href="about.html">О нас</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+  </header>
+
+  <!-- ГЕРОЙ -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="hero-tag">✦ Премиум текстиль</span>
+      <h1>Текстильный декор<br><span>для вашего дома</span></h1>
+      <p>Эксклюзивные обои, шторы, скатерти и ковры. Создайте интерьер своей мечты с ТРИде.</p>
+      <div class="hero-buttons">
+        <a href="wallpaper.html" class="btn-gold">Смотреть каталог</a>
+        <a href="about.html" class="btn-gold btn-outline">О бренде</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- РАЗДЕЛИТЕЛЬ -->
+  <div class="divider"></div>
+
+  <!-- КАТЕГОРИИ -->
+  <section class="section">
+    <h2 class="section-title">✦ Наши <span>категории</span></h2>
+    <div class="category-grid">
+      <a href="wallpaper.html" class="category-card">
+        <div class="category-icon">🖼</div>
+        <h3>Обои</h3>
+        <p>Премиум коллекции</p>
+        <span class="btn-gold btn-small">Перейти</span>
+      </a>
+      <a href="curtains.html" class="category-card">
+        <div class="category-icon">🪟</div>
+        <h3>Шторы</h3>
+        <p>Эксклюзивные ткани</p>
+        <span class="btn-gold btn-small">Перейти</span>
+      </a>
+      <a href="tablecloth.html" class="category-card">
+        <div class="category-icon">🍽</div>
+        <h3>Скатерти</h3>
+        <p>Для особых случаев</p>
+        <span class="btn-gold btn-small">Перейти</span>
+      </a>
+      <a href="carpets.html" class="category-card">
+        <div class="category-icon">🧶</div>
+        <h3>Ковры</h3>
+        <p>Уют и стиль</p>
+        <span class="btn-gold btn-small">Перейти</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ПРЕИМУЩЕСТВА -->
+  <section class="section features">
+    <div class="features-grid">
+      <div class="feature-item">
+        <div class="feature-icon">✦</div>
+        <h3>Премиум качество</h3>
+        <p>Только лучшие материалы от ведущих производителей</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">✦</div>
+        <h3>Уникальный дизайн</h3>
+        <p>Эксклюзивные коллекции, разработанные с любовью</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">✦</div>
+        <h3>Индивидуальные заказы</h3>
+        <p>Любые размеры и дизайны под ваш интерьер</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">✦</div>
+        <h3>Доставка по России</h3>
+        <p>Быстрая и надёжная доставка в любой регион</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОДВАЛ -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">✦ ТРИ<span>де</span></div>
+      <p>Текстильный декор премиум-класса</p>
+      <div class="social-links">
+        <a href="#" class="social-link">Instagram</a>
+        <a href="#" class="social-link">Telegram</a>
+        <a href="#" class="social-link">VK</a>
+        <a href="#" class="social-link">YouTube</a>
+      </div>
+      <p class="copyright">© 2026 ТРИде. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <!-- ПОДКЛЮЧЕНИЕ СКРИПТОВ -->
+  <script src="script.js"></script>
+</body>
+</html>

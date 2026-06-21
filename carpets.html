@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ТРИде — Ковры премиум</title>
+
+  <meta name="description" content="Эксклюзивные ковры для вашего дома. Премиум качество, уникальный дизайн.">
+  <meta name="theme-color" content="#0a0a0a">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/images/favicon.png">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="catalog.css">
+</head>
+<body>
+  <canvas id="starfield"></canvas>
+  <div id="particles"></div>
+
+  <header class="header">
+    <a href="index.html" class="logo">✦ ТРИ<span>де</span></a>
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="wallpaper.html">Обои</a>
+      <a href="curtains.html">Шторы</a>
+      <a href="tablecloth.html">Скатерти</a>
+      <a href="carpets.html" class="active">Ковры</a>
+      <a href="about.html">О нас</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+  </header>
+
+  <main class="catalog-page">
+    <div class="catalog-header">
+      <h1>Ковры <span>премиум</span></h1>
+      <p>Уют и стиль для вашего интерьера</p>
+    </div>
+
+    <div class="catalog-grid">
+      <div class="product-card">
+        <div class="product-image">
+          <img src="assets/images/products/carpets1.jpg" alt="Золотой ковёр" onerror="this.src='https://via.placeholder.com/400x500/1a1a1a/d4af37?text=ТРИде'">
+          <span class="product-badge">Хит</span>
+        </div>
+        <div class="product-info">
+          <h3>Золотой оазис</h3>
+          <div class="product-details">
+            <span class="product-category">Премиум</span>
+            <span class="product-price">4 500 ₽</span>
+          </div>
+          <p class="product-description">Роскошный ковёр с золотым узором. Создаёт атмосферу дворцового интерьера.</p>
+          <div class="product-specs">
+            <span>Размер: 200×300 см</span>
+            <span>Материал: Полиэстер</span>
+          </div>
+          <a href="contacts.html" class="btn-gold">Заказать</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="assets/images/products/carpets2.jpg" alt="Чёрный ковёр" onerror="this.src='https://via.placeholder.com/400x500/1a1a1a/d4af37?text=ТРИде'">
+          <span class="product-badge">Новинка</span>
+        </div>
+        <div class="product-info">
+          <h3>Чёрный кристалл</h3>
+          <div class="product-details">
+            <span class="product-category">Эксклюзив</span>
+            <span class="product-price">5 800 ₽</span>
+          </div>
+          <p class="product-description">Элегантный чёрный ковёр с мерцающим эффектом. Идеален для современных интерьеров.</p>
+          <div class="product-specs">
+            <span>Размер: 160×230 см</span>
+            <span>Материал: Шерсть/Полиэстер</span>
+          </div>
+          <a href="contacts.html" class="btn-gold">Заказать</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="assets/images/products/carpets3.jpg" alt="Белый ковёр" onerror="this.src='https://via.placeholder.com/400x500/1a1a1a/d4af37?text=ТРИде'">
+          <span class="product-badge">Классика</span>
+        </div>
+        <div class="product-info">
+          <h3>Белое облако</h3>
+          <div class="product-details">
+            <span class="product-category">Классика</span>
+            <span class="product-price">3 200 ₽</span>
+          </div>
+          <p class="product-description">Нежный белый ковёр с золотым узором. Универсальное решение для любого интерьера.</p>
+          <div class="product-specs">
+            <span>Размер: 180×270 см</span>
+            <span>Материал: Полиэстер</span>
+          </div>
+          <a href="contacts.html" class="btn-gold">Заказать</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="load-more-wrapper">
+      <button id="loadMoreCarpets" class="btn-gold">Показать еще (0/3) ✦</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">✦ ТРИ<span>де</span></div>
+      <p>Текстильный декор премиум-класса</p>
+      <div class="social-links">
+        <a href="#" class="social-link">Instagram</a>
+        <a href="#" class="social-link">Telegram</a>
+        <a href="#" class="social-link">VK</a>
+        <a href="#" class="social-link">YouTube</a>
+      </div>
+      <p class="copyright">© 2026 ТРИде. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

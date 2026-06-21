@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ТРИде — Обои премиум-класса</title>
+
+  <meta name="description" content="Эксклюзивные обои для вашего интерьера. Премиум качество, уникальный дизайн.">
+  <meta name="theme-color" content="#0a0a0a">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/images/favicon.png">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="catalog.css">
+</head>
+<body>
+  <canvas id="starfield"></canvas>
+  <div id="particles"></div>
+
+  <!-- ХЕДЕР -->
+  <header class="header">
+    <a href="index.html" class="logo">✦ ТРИ<span>де</span></a>
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="wallpaper.html" class="active">Обои</a>
+      <a href="curtains.html">Шторы</a>
+      <a href="tablecloth.html">Скатерти</a>
+      <a href="carpets.html">Ковры</a>
+      <a href="about.html">О нас</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+  </header>
+
+  <!-- КАТАЛОГ -->
+  <main class="catalog-page">
+    <div class="catalog-header">
+      <h1>Обои <span>премиум-класса</span></h1>
+      <p>Эксклюзивные коллекции для вашего интерьера</p>
+    </div>
+
+    <div class="catalog-grid">
+      <div class="product-card">
+        <div class="product-image">
+          <img src="assets/images/products/wallpaper1.jpg" alt="Золотые обои" onerror="this.src='https://via.placeholder.com/400x500/1a1a1a/d4af37?text=ТРИде'">
+          <span class="product-badge">Хит</span>
+        </div>
+        <div class="product-info">
+          <h3>Золотая коллекция</h3>
+          <div class="product-details">
+            <span class="product-category">Премиум</span>
+            <span class="product-price">2 500 ₽ / рулон</span>
+          </div>
+          <p class="product-description">Роскошные обои с золотым тиснением. Создают атмосферу дворцового интерьера.</p>
+          <div class="product-specs">
+            <span>Ширина: 1.06 м</span>
+            <span>Длина: 10 м</span>
+          </div>
+          <a href="contacts.html" class="btn-gold">Заказать</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="assets/images/products/wallpaper2.jpg" alt="Чёрные обои" onerror="this.src='https://via.placeholder.com/400x500/1a1a1a/d4af37?text=ТРИде'">
+          <span class="product-badge">Новинка</span>
+        </div>
+        <div class="product-info">
+          <h3>Чёрный жемчуг</h3>
+          <div class="product-details">
+            <span class="product-category">Эксклюзив</span>
+            <span class="product-price">3 200 ₽ / рулон</span>
+          </div>
+          <p class="product-description">Глубокие чёрные обои с жемчужным отливом. Идеальны для современных интерьеров.</p>
+          <div class="product-specs">
+            <span>Ширина: 1.06 м</span>
+            <span>Длина: 10 м</span>
+          </div>
+          <a href="contacts.html" class="btn-gold">Заказать</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="assets/images/products/wallpaper3.jpg" alt="Белые обои" onerror="this.src='https://via.placeholder.com/400x500/1a1a1a/d4af37?text=ТРИде'">
+          <span class="product-badge">Классика</span>
+        </div>
+        <div class="product-info">
+          <h3>Белая элегантность</h3>
+          <div class="product-details">
+            <span class="product-category">Классика</span>
+            <span class="product-price">1 800 ₽ / рулон</span>
+          </div>
+          <p class="product-description">Изысканные белые обои с тонким золотым узором. Универсальное решение.</p>
+          <div class="product-specs">
+            <span>Ширина: 1.06 м</span>
+            <span>Длина: 10 м</span>
+          </div>
+          <a href="contacts.html" class="btn-gold">Заказать</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="assets/images/products/wallpaper4.jpg" alt="Тёмные обои" onerror="this.src='https://via.placeholder.com/400x500/1a1a1a/d4af37?text=ТРИде'">
+          <span class="product-badge">Хит</span>
+        </div>
+        <div class="product-info">
+          <h3>Тёмный бархат</h3>
+          <div class="product-details">
+            <span class="product-category">Премиум</span>
+            <span class="product-price">2 900 ₽ / рулон</span>
+          </div>
+          <p class="product-description">Тёмно-серые обои с бархатистой текстурой и золотыми вставками.</p>
+          <div class="product-specs">
+            <span>Ширина: 1.06 м</span>
+            <span>Длина: 10 м</span>
+          </div>
+          <a href="contacts.html" class="btn-gold">Заказать</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- КНОПКА "ПОКАЗАТЬ ЕЩЕ" -->
+    <div class="load-more-wrapper">
+      <button id="loadMoreWallpaper" class="btn-gold">Показать еще (0/4) ✦</button>
+    </div>
+  </main>
+
+  <!-- ПОДВАЛ -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">✦ ТРИ<span>де</span></div>
+      <p>Текстильный декор премиум-класса</p>
+      <div class="social-links">
+        <a href="#" class="social-link">Instagram</a>
+        <a href="#" class="social-link">Telegram</a>
+        <a href="#" class="social-link">VK</a>
+        <a href="#" class="social-link">YouTube</a>
+      </div>
+      <p class="copyright">© 2026 ТРИде. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
